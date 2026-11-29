@@ -28,14 +28,14 @@ const KICHU_URL = "https://kichu.dev/";
 
 const content = {
   name: "Sifat Jasim",
-  tagline: "Co-founder, Kichu",
-  role: "Co-founder",
-  eyebrow: "Co-founder, Kichu · Dhaka, Bangladesh",
+  tagline: "Co-founder and Country Manager, Kichu",
+  role: "Co-founder and Country Manager",
+  eyebrow: "Co-founder and Country Manager, Kichu · Dhaka, Bangladesh",
   headline: "I stay with things until they&nbsp;work.",
   ogLine: "I stay with things until they work.",
-  intro: `I'm Sifat, a co-founder of <a class="u" href="${KICHU_URL}">Kichu</a>. I've spent five years building software for schools and shops, and at Kichu I work on making sure what we ship holds up.`,
+  intro: `I'm Sifat, a co-founder and Country Manager of <a class="u" href="${KICHU_URL}">Kichu</a>. I've spent five years building software for schools and shops, and at Kichu I work on making sure what we ship holds up.`,
   description:
-    "Sifat Jasim is a co-founder of Kichu, where he works on making sure the software holds up. Five years building SaaS and learning platforms.",
+    "Sifat Jasim is a co-founder and Country Manager of Kichu, where he works on making sure the software holds up. Five years building SaaS and learning platforms.",
   contactLine:
     "Email is the best way to reach me. I'm glad to hear from anyone building for small businesses, or anyone who wants to talk about testing software that AI agents write.",
   links: [
