@@ -72,7 +72,7 @@ const content = {
       org: "Peña Madridista Bangladesh",
       role: "Built and runs its platform, solo",
       when: "Side project",
-      note: `The website of Bangladesh's official Real Madrid supporters' club: memberships for 1,500+ people, event sign-ups, ticket requests and a merch store. <a class="u" href="https://pmadridistabd.com/">pmadridistabd.com</a>`,
+      note: `The website of Bangladesh's official Real Madrid supporters' club: 2,000+ accounts, 300+ paid members this season, event sign-ups, ticket requests and a merch store. <a class="u" href="https://pmadridistabd.com/">pmadridistabd.com</a>`,
     },
     {
       org: "Madridismo Corner",
@@ -84,7 +84,13 @@ const content = {
       org: "Pathao Merchant SDK",
       role: "Author",
       when: "Open source",
-      note: `A typed toolkit for the Pathao courier's merchant API, on npm with 3,000+ downloads. <a class="u" href="https://github.com/Sifat07/pathao-merchant-sdk">GitHub</a>`,
+      note: `A typed toolkit for the Pathao courier's merchant API, on npm with 5,600+ downloads in the last year. <a class="u" href="https://github.com/Sifat07/pathao-merchant-sdk">GitHub</a>`,
+    },
+    {
+      org: "Steadfast Merchant SDK",
+      role: "Author",
+      when: "Open source",
+      note: `A zero-dependency TypeScript toolkit for the Steadfast courier's merchant API, on npm with 1,300+ downloads in the last year. <a class="u" href="https://github.com/Sifat07/steadfast-merchant-sdk">GitHub</a>`,
     },
   ],
   earlier:
