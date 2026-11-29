@@ -88,7 +88,7 @@ const content = {
     },
   ],
   earlier:
-    "Education: Master's in Information Technology, University of Dhaka (2021); BSc in Computer Science &amp; Engineering, American International University–Bangladesh (2018).",
+    "Education: Master's in Information Technology, University of Dhaka (2022); BSc in Computer Science &amp; Engineering, American International University–Bangladesh (2018).",
 };
 
 /* ---------------------------------------------------------------------------- */
