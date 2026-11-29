@@ -59,7 +59,7 @@ const content = {
   ],
 
   offClock:
-    "A Real Madrid fan since Zidane's volley in the 2002 final. That's how I ended up spending six years writing to the club until Bangladesh got its first official supporters' club, Peña Madridista Bangladesh, which I co-founded and where I'm still Secretary. I play in our weekly football session too. And there's music on almost every day, any genre: Alvaro Soler and Juanes one minute, Arijit Singh or Skillet the next, plus a Spanish playlist I keep adding to.",
+    "A Real Madrid fan since Zidane's volley in the 2002 final. That's how I ended up spending six years writing to the club until Bangladesh got its first official supporters' club, Peña Madridista Bangladesh, which I co-founded and where I'm still Secretary. I play in our weekly football session too. And there's music on almost every day, any genre: Alvaro Soler and Juanes one minute, Arijit Singh or Skillet the next, plus a Spanish playlist I keep adding to. Films and series the same way, in whatever language the story is in: Telugu films, Korean dramas, Turkish series.",
 
   work: [
     {
