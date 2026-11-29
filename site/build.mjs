@@ -72,7 +72,7 @@ const content = {
       org: "Peña Madridista Bangladesh",
       role: "Built and runs its platform, solo",
       when: "Side project",
-      note: `The website of Bangladesh's official Real Madrid supporters' club: 2,000+ accounts and 300+ paid members a season, event sign-ups, ticket requests and a merch store. <a class="u" href="https://pmadridistabd.com/">pmadridistabd.com</a>`,
+      note: `The website of Bangladesh's official Real Madrid supporters' club: 2,000+ accounts, 300+ paid members this season, event sign-ups, ticket requests and a merch store. <a class="u" href="https://pmadridistabd.com/">pmadridistabd.com</a>`,
     },
     {
       org: "Madridismo Corner",
