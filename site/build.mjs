@@ -28,14 +28,14 @@ const KICHU_URL = "https://kichu.dev/";
 
 const content = {
   name: "Sifat Jasim",
-  tagline: "Co-founder, Kichu",
-  role: "Co-founder",
-  eyebrow: "Co-founder, Kichu · Dhaka, Bangladesh",
+  tagline: "Co-founder and Country Manager, Kichu",
+  role: "Co-founder and Country Manager",
+  eyebrow: "Co-founder and Country Manager, Kichu · Dhaka, Bangladesh",
   headline: "I stay with things until they&nbsp;work.",
   ogLine: "I stay with things until they work.",
-  intro: `I'm Sifat, a co-founder of <a class="u" href="${KICHU_URL}">Kichu</a>. I've spent five years building software for schools and shops, and at Kichu I work on making sure what we ship holds up.`,
+  intro: `I'm Sifat, a co-founder and Country Manager of <a class="u" href="${KICHU_URL}">Kichu</a>. I've spent five years building software for schools and shops, and at Kichu I work on making sure what we ship holds up.`,
   description:
-    "Sifat Jasim is a co-founder of Kichu, where he works on making sure the software holds up. Five years building SaaS and learning platforms.",
+    "Sifat Jasim is a co-founder and Country Manager of Kichu, where he works on making sure the software holds up. Five years building SaaS and learning platforms.",
   contactLine:
     "Email is the best way to reach me. I'm glad to hear from anyone building for small businesses, or anyone who wants to talk about testing software that AI agents write.",
   links: [
@@ -59,7 +59,7 @@ const content = {
   ],
 
   offClock:
-    "A Real Madrid fan since Zidane's volley in the 2002 final. That's how I ended up spending six years writing to the club until Bangladesh got its first official supporters' club, Peña Madridista Bangladesh, where I'm still Secretary. I play in our weekly football session too. And there's music on almost every day, any genre: Alvaro Soler and Juanes one minute, Arijit Singh or Skillet the next, plus a Spanish playlist I keep adding to.",
+    "A Real Madrid fan since Zidane's volley in the 2002 final. That's how I ended up spending six years writing to the club until Bangladesh got its first official supporters' club, Peña Madridista Bangladesh, which I co-founded and where I'm still Secretary. I play in our weekly football session too. And there's music on almost every day, any genre: Alvaro Soler and Juanes one minute, Arijit Singh or Skillet the next, plus a Spanish playlist I keep adding to.",
 
   work: [
     {
@@ -88,7 +88,7 @@ const content = {
     },
   ],
   earlier:
-    "Education: Master's in Information Technology, University of Dhaka (2021); BSc in Computer Science &amp; Engineering, American International University–Bangladesh (2018).",
+    "Education: Master's in Information Technology, University of Dhaka (2022); BSc in Computer Science &amp; Engineering, American International University–Bangladesh (2018).",
 };
 
 /* ---------------------------------------------------------------------------- */
